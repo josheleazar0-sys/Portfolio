@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Josh Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="stylesfront.css" />
+  <script src="darkmode.js" defer></script>
+</head>
+<body class="">
+
+<!-- ── Fixed Header ──────────────────────────────────── -->
+<header id="site-header">
+  <div class="logo-mark">JE</div>
+
+  <nav>
+    <ul>
+      <li><a href="#home"      class="nav-link">Home</a></li>
+      <li><a href="#about"     class="nav-link">About</a></li>
+      <li><a href="#services"  class="nav-link">Services</a></li>
+      <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+      <li><a href="#certifications"   class="nav-link">Certifications</a></li>
+      <li><a href="#github"    class="nav-link">GitHub</a></li>
+      <li><a href="#linkedin"  class="nav-link">LinkedIn</a></li>
+      <li><a href="#contact"   class="nav-link">Contact</a></li>
+    </ul>
+  </nav>
+
+  <button id="theme-switch" aria-label="Toggle dark mode">
+    <!-- Moon icon (light mode → switch to dark) -->
+    <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"><path d="M380-880q83 0 156 31.5T663-763q54 54 85.5 127T780-480q0 83-31.5 156T663-197q-54 54-127 85.5T380-80q-53 0-103.5-13.5T180-134q93-54 146.5-146T380-480q0-108-53.5-200T180-826q46-27 96.5-40.5T380-880Z"/></svg>
+    <!-- Sun icon (dark mode → switch to light) -->
+    <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"><path d="M338.5-338.5Q280-397 280-480t58.5-141.5Q397-680 480-680t141.5 58.5Q680-563 680-480t-58.5 141.5Q563-280 480-280t-141.5-58.5ZM200-440H40v-80h160v80Zm720 0H760v-80h160v80ZM440-760v-160h80v160h-80Zm0 720v-160h80v160h-80ZM256-650l-101-97 57-59 96 100-52 56Zm492 496-97-101 53-55 101 97-57 59Zm-98-550 97-101 59 57-100 96-56-52ZM154-212l101-97 55 53-97 101-59-57Z"/></svg>
+  </button>
+
+  <!-- Hamburger for mobile -->
+  <button id="menu-toggle" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<!-- ── Main scrollable content ──────────────────────── -->
+<main>
+
+  <!-- 1. HOME — light bg -->
+  <section id="home" class="section section--light">
+    <div class="section-inner home-layout">
+      <div class="hometext reveal">
+        <p class="greeting">HI THERE! I'M</p>
+        <h1>Josh<br>Eleazar</h1>
+        <h2>2nd Year BS Computer Engineering</h2>
+        <p class="description">
+          I'm currently learning both front-end and back-end development under my professor, John Harvey. I'm continuously improving my skills by practicing coding, exploring new technologies, and applying what I learn to real projects, with the goal of becoming a well-rounded, competent developer.
+        </p>
+        <button class="glow-btn" onclick="openModal()">Hire Me</button>
+      </div>
+
+      <div class="avatar reveal reveal--delay">
+        <img src="Josh-removebg-preview.png" alt="Josh Eleazar" />
+        <div class="carousel">
+          <div class="group">
+            <div class="card"><img src="image.png" alt="Skill" /></div>
+            <div class="card"><img src="html logo.avif" alt="HTML" /></div>
+            <div class="card"><img src="css.png" alt="CSS" /></div>
+          </div>
+          <div class="group" aria-hidden="true">
+            <div class="card"><img src="image.png" alt="Skill" /></div>
+            <div class="card"><img src="html logo.avif" alt="HTML" /></div>
+            <div class="card"><img src="css.png" alt="CSS" /></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. ABOUT — dark bg -->
+  <section id="about" class="section section--dark">
+    <div class="section-inner reveal">
+      <span class="section-tag">Who I Am</span>
+      <h2 class="section-title">About Me</h2>
+      <p class="section-body">
+        I'm a passionate computer engineering student looking for opportunities to develop my skills in web development.
+      </p>
+      <ul class="fact-list">
+        <li><span class="fact-icon"></span> 19 Years Old</li>
+        <li><span class="fact-icon"></span> Pagbilao, Quezon</li>
+        <li><span class="fact-icon"></span> Southern Luzon State University</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 3. SERVICES — light bg -->
+  <section id="services" class="section section--light">
+    <div class="section-inner reveal">
+      <span class="section-tag">What I Do</span>
+      <h2 class="section-title">Services</h2>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">🎨</div>
+          <h3>Web Design</h3>
+          <p>Crafting beautiful, intuitive interfaces that leave a lasting impression.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">💻</div>
+          <h3>Front-end Dev</h3>
+          <p>Building responsive, interactive UIs with clean, modern HTML/CSS/JS.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">⚙️</div>
+          <h3>Back-end Dev</h3>
+          <p>Server-side logic, databases, and APIs to power your applications.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🗂️</div>
+          <h3>Portfolio Creation</h3>
+          <p>Personal portfolio sites that showcase your work and tell your story.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. PORTFOLIO — dark bg -->
+  <section id="portfolio" class="section section--dark">
+    <div class="section-inner reveal">
+      <span class="section-tag">My Work</span>
+      <h2 class="section-title">Portfolio</h2>
+      <p class="section-body">Here are some of my projects.</p>
+      <div class="portfolio-placeholder">
+        <p> Projects coming soon — stay tuned!</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="certifications" class="section section--light">
+    <div class="section-inner reveal">
+      <span class="section-tag">My Certifications</span>
+      <h2 class="section-title">Certifications</h2>
+      <p class="section-body">Here are some of my certifications.</p>
+      <div class="certifications-placeholder">
+        <p> Projects coming soon — stay tuned!</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. GITHUB — light bg -->
+  <section id="github" class="section section--dark">
+    <div class="section-inner reveal">
+      <span class="section-tag">Open Source</span>
+      <h2 class="section-title">Follow My GitHub</h2>
+      <p class="section-body">This is for my future! Check out my repositories and contributions.</p>
+      <button class="outline-btn" onclick="goToGithub()">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+        Visit My GitHub
+      </button>
+    </div>
+  </section>
+
+  <!-- 6. LINKEDIN — dark bg -->
+  <section id="linkedin" class="section section--light">
+    <div class="section-inner reveal">
+      <span class="section-tag">Professional</span>
+      <h2 class="section-title">Follow My LinkedIn</h2>
+      <p class="section-body">Check out my certifications and professional journey.</p>
+      <button class="outline-btn outline-btn--light" onclick="goToLinkedIn()">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        Visit My LinkedIn
+      </button>
+    </div>
+  </section>
+
+  <!-- 7. CONTACT — light bg -->
+  <section id="contact" class="section section--dark">
+    <div class="section-inner reveal">
+      <span class="section-tag">Get In Touch</span>
+      <h2 class="section-title">Contact Me</h2>
+      <div class="contact-grid">
+        <a href="mailto:josheleazar0@gmail.com" class="contact-card">
+          <span class="contact-icon">✉️</span>
+          <span class="contact-label">Email</span>
+          <span class="contact-value">josheleazar0@gmail.com</span>
+        </a>
+        <a href="https://www.facebook.com/" target="_blank" class="contact-card">
+          <span class="contact-icon">💬</span>
+          <span class="contact-label">Facebook</span>
+          <span class="contact-value">Josh Gabriel F. Eleazar</span>
+        </a>
+        <a href="tel:09937569653" class="contact-card">
+          <span class="contact-icon">📱</span>
+          <span class="contact-label">Phone</span>
+          <span class="contact-value">09937569653</span>
+        </a>
+      </div>
+      <button class="glow-btn" style="margin-top:2.5rem" onclick="openModal()">Send an Inquiry</button>
+    </div>
+  </section>
+
+</main>
+
+<!-- ── Footer ────────────────────────────────────────── -->
+<footer>
+  <p>© 2025 Josh Eleazar · Built with love and a lot of stress</p>
+</footer>
+
+<!-- ── Scripts ───────────────────────────────────────── -->
+<script>
+  /* ---------- External links ---------- */
+  function goToLinkedIn() { window.open("https://www.linkedin.com/in/bscpe-1a-eleazar-j-2060803b1/", "_blank"); }
+  function goToGithub()   { window.open("https://github.com/josheleazar0-sys", "_blank"); }
+
+  /* ---------- Active nav on scroll ---------- */
+  const navLinks = document.querySelectorAll('.nav-link');
+  const sections = document.querySelectorAll('section[id]');
+
+  function setActiveNav() {
+    const scrollY = window.scrollY + 120;
+    sections.forEach(sec => {
+      const top    = sec.offsetTop;
+      const height = sec.offsetHeight;
+      const id     = sec.getAttribute('id');
+      if (scrollY >= top && scrollY < top + height) {
+        navLinks.forEach(l => l.classList.remove('active'));
+        const link = document.querySelector(`.nav-link[href="#${id}"]`);
+        if (link) link.classList.add('active');
+      }
+    });
+  }
+  window.addEventListener('scroll', setActiveNav, { passive: true });
+  setActiveNav();
+
+  /* ---------- Header shadow on scroll ---------- */
+  const header = document.getElementById('site-header');
+  window.addEventListener('scroll', () => {
+    header.classList.toggle('scrolled', window.scrollY > 30);
+  }, { passive: true });
+
+  /* ---------- Scroll reveal ---------- */
+  const revealEls = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
+    });
+  }, { threshold: 0.12 });
+  revealEls.forEach(el => io.observe(el));
+
+  /* ---------- Mobile menu toggle ---------- */
+  const menuBtn = document.getElementById('menu-toggle');
+  const nav     = document.querySelector('nav');
+  menuBtn.addEventListener('click', () => {
+    nav.classList.toggle('open');
+    menuBtn.classList.toggle('open');
+  });
+  navLinks.forEach(l => l.addEventListener('click', () => {
+    nav.classList.remove('open');
+    menuBtn.classList.remove('open');
+  }));
+</script>
+
+<!-- EmailJS -->
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script>emailjs.init("pWtXChJH4mds4Aj6u");</script>
+
+<!-- ── Modal ─────────────────────────────────────────── -->
+<div class="overlay" id="overlay" onclick="handleOverlayClick(event)">
+  <div class="modal" id="modal">
+
+    <div id="form-view">
+      <div class="modal-header">
+        <div>
+          <div class="modal-title">Let's work together</div>
+          <div class="modal-sub">Fill in the details and I'll reply within 24 hours.</div>
+        </div>
+        <button class="close-btn" onclick="closeModal()">&#x2715;</button>
+      </div>
+
+      <div class="form-grid">
+        <div class="form-group" id="grp-name">
+          <label>Full Name <span class="req">*</span></label>
+          <input type="text" id="f-name" placeholder="Josh Eleazar" />
+          <span class="err-msg">Please enter your full name.</span>
+        </div>
+        <div class="form-group" id="grp-email">
+          <label>Email Address <span class="req">*</span></label>
+          <input type="email" id="f-email" placeholder="josh@gmail.com" />
+          <span class="err-msg">Please enter a valid email address.</span>
+        </div>
+        <div class="form-group" id="grp-phone">
+          <label>Phone <span class="opt">(optional)</span></label>
+          <input type="tel" id="f-phone" placeholder="09998279180" />
+          <span class="err-msg">Please enter a valid phone number.</span>
+        </div>
+        <div class="form-group" id="grp-company">
+          <label>Company <span class="opt">(optional)</span></label>
+          <input type="text" id="f-company" placeholder="Josh Inc" />
+          <span class="err-msg"></span>
+        </div>
+        <div class="form-group" id="grp-type">
+          <label>Project Type <span class="req">*</span></label>
+          <select id="f-type">
+            <option value="">Select a type...</option>
+            <option>Web Development</option>
+            <option>Design</option>
+            <option>Mobile App</option>
+            <option>Other</option>
+          </select>
+          <span class="err-msg">Please select a project type.</span>
+        </div>
+        <div class="form-group" id="grp-budget">
+          <label>Budget Range <span class="req">*</span></label>
+          <select id="f-budget">
+            <option value="">Select a range...</option>
+            <option>Under $500</option>
+            <option>$500 - $1,000</option>
+            <option>$1,000 - $5,000</option>
+            <option>$5,000 - $10,000</option>
+            <option>$10,000+</option>
+          </select>
+          <span class="err-msg">Please select a budget range.</span>
+        </div>
+        <div class="form-group full" id="grp-desc">
+          <label>Project Description <span class="req">*</span></label>
+          <textarea id="f-desc" placeholder="Tell me about your project..."></textarea>
+          <span class="err-msg">Please describe your project (at least 20 characters).</span>
+        </div>
+        <div class="form-group full">
+          <button class="submit-btn" id="submit-btn" onclick="submitForm()">Send Inquiry</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="success-view" style="display:none">
+      <div class="modal-header" style="justify-content:flex-end">
+        <button class="close-btn" onclick="closeModal()">&#x2715;</button>
+      </div>
+      <div class="success-screen">
+        <div class="success-icon">&#10003;</div>
+        <h3>Inquiry sent!</h3>
+        <p>Thanks for reaching out — I'll reply within 24 hours.</p>
+        <button class="btn-ghost" onclick="resetForm()">Send another inquiry</button>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script>
+  function openModal()  { document.getElementById('overlay').classList.add('open'); document.body.style.overflow = 'hidden'; }
+  function closeModal() { document.getElementById('overlay').classList.remove('open'); document.body.style.overflow = ''; }
+  function handleOverlayClick(e) { if (e.target === document.getElementById('overlay')) closeModal(); }
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+
+  function validate() {
+    let ok = true;
+    function check(inputId, groupId, testFn, msg) {
+      const el = document.getElementById(inputId), grp = document.getElementById(groupId);
+      if (!testFn(el.value.trim())) {
+        grp.classList.add('has-error'); el.classList.add('error');
+        if (msg) grp.querySelector('.err-msg').textContent = msg;
+        ok = false;
+      } else { grp.classList.remove('has-error'); el.classList.remove('error'); }
+    }
+    check('f-name',   'grp-name',   v => v.length > 1,  'Please enter your full name.');
+    check('f-email',  'grp-email',  v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v), 'Please enter a valid email address.');
+    check('f-type',   'grp-type',   v => v !== '',       'Please select a project type.');
+    check('f-budget', 'grp-budget', v => v !== '',       'Please select a budget range.');
+    check('f-desc',   'grp-desc',   v => v.length >= 20, 'Please describe your project (at least 20 characters).');
+    const phone = document.getElementById('f-phone').value.trim();
+    if (phone) check('f-phone', 'grp-phone', v => v.replace(/\D/g,'').length >= 7, 'Please enter a valid phone number.');
+    return ok;
+  }
+
+  function submitForm() {
+    if (!validate()) return;
+    const btn = document.getElementById('submit-btn');
+    btn.disabled = true;
+    btn.innerHTML = '<span class="spinner"></span>Sending...';
+
+    emailjs.send('service_dnh231e', 'template_ghfh5jb', {
+      from_name:    document.getElementById('f-name').value.trim(),
+      from_email:   document.getElementById('f-email').value.trim(),
+      phone:        document.getElementById('f-phone').value.trim()   || 'Not provided',
+      company:      document.getElementById('f-company').value.trim() || 'Not provided',
+      project_type: document.getElementById('f-type').value,
+      budget:       document.getElementById('f-budget').value,
+      message:      document.getElementById('f-desc').value.trim(),
+    })
+    .then(() => {
+      document.getElementById('form-view').style.display    = 'none';
+      document.getElementById('success-view').style.display = 'block';
+    })
+    .catch(err => {
+      console.error(err);
+      btn.disabled = false;
+      btn.textContent = 'Send Inquiry';
+      alert('Something went wrong — please try again.');
+    });
+  }
+
+  function resetForm() {
+    ['f-name','f-email','f-phone','f-company','f-desc'].forEach(id => document.getElementById(id).value = '');
+    ['f-type','f-budget'].forEach(id => document.getElementById(id).selectedIndex = 0);
+    document.querySelectorAll('.has-error').forEach(el => el.classList.remove('has-error'));
+    document.querySelectorAll('.error').forEach(el => el.classList.remove('error'));
+    document.getElementById('submit-btn').disabled = false;
+    document.getElementById('submit-btn').textContent = 'Send Inquiry';
+    document.getElementById('form-view').style.display    = 'block';
+    document.getElementById('success-view').style.display = 'none';
+  }
+</script>
+
+</body>
+</html>
